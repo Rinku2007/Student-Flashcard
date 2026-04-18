@@ -67,21 +67,19 @@ student-management/
 │   │   └── Student.js
 │   ├── routes/
 │   │   └── studentRoutes.js
-│   ├── uploads/
+│   ├── public/              # frontend yahi hai
+│   │   ├── index.html
+│   │   ├── style.css
+│   │   └── script.js
 │   └── server.js
 │
-├── public/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
+├── uploads/                 # ✅ images yaha store hoti hain
 │
 ├── screenshots/
-│   ├── dashboard.png
-│   ├── create.png
-│   ├── edit.png
-│   └── delete.png
+│   └── dashboard.png
 │
 ├── .env
+├── .gitignore
 ├── package.json
 ```
 
